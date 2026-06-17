@@ -1,0 +1,88 @@
+{
+  "hash": "bcb01879",
+  "configHash": "be396d0c",
+  "lockfileHash": "c550e1dd",
+  "browserHash": "cff9ce79",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "eeb423ed",
+      "needsInterop": true
+    },
+    "lucide-react": {
+      "src": "../../node_modules/lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "4db34fb0",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "e1eb1e63",
+      "needsInterop": true
+    },
+    "@radix-ui/react-dialog": {
+      "src": "../../node_modules/@radix-ui/react-dialog/dist/index.mjs",
+      "file": "@radix-ui_react-dialog.js",
+      "fileHash": "487a4838",
+      "needsInterop": false
+    },
+    "zustand": {
+      "src": "../../node_modules/zustand/esm/index.mjs",
+      "file": "zustand.js",
+      "fileHash": "8322fce6",
+      "needsInterop": false
+    },
+    "@xyflow/react": {
+      "src": "../../node_modules/@xyflow/react/dist/esm/index.js",
+      "file": "@xyflow_react.js",
+      "fileHash": "387083c9",
+      "needsInterop": false
+    },
+    "@radix-ui/react-tabs": {
+      "src": "../../node_modules/@radix-ui/react-tabs/dist/index.mjs",
+      "file": "@radix-ui_react-tabs.js",
+      "fileHash": "4c815618",
+      "needsInterop": false
+    },
+    "@radix-ui/react-slider": {
+      "src": "../../node_modules/@radix-ui/react-slider/dist/index.mjs",
+      "file": "@radix-ui_react-slider.js",
+      "fileHash": "e5d12ae6",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "9c63e338",
+      "needsInterop": true
+    },
+    "@tanstack/react-query": {
+      "src": "../../node_modules/@tanstack/react-query/build/modern/index.js",
+      "file": "@tanstack_react-query.js",
+      "fileHash": "166b69cc",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-UL3XPZ2L": {
+      "file": "chunk-UL3XPZ2L.js"
+    },
+    "chunk-GXUVWFE5": {
+      "file": "chunk-GXUVWFE5.js"
+    },
+    "chunk-GOFFDR7M": {
+      "file": "chunk-GOFFDR7M.js"
+    },
+    "chunk-2SDOTMCZ": {
+      "file": "chunk-2SDOTMCZ.js"
+    },
+    "chunk-VUYEOVZN": {
+      "file": "chunk-VUYEOVZN.js"
+    },
+    "chunk-3UM5AGUI": {
+      "file": "chunk-3UM5AGUI.js"
+    }
+  }
+}
