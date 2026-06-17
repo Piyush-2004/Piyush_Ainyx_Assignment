@@ -1,5 +1,7 @@
 # App Dependency Graph Builder
 
+🚀 **Live Demo**: [ainyx-phi.vercel.app](https://ainyx-phi.vercel.app)
+
 An interactive, responsive single-page web application to visualize, mock, and adjust resource configuration profiles for a group of applications. Designed and optimized as a frontend intern take-home challenge.
 
 ---
